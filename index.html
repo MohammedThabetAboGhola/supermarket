@@ -1551,7 +1551,7 @@
 // ==================== DATA LAYER: Firestore (سجل لكل وثيقة) + أوفلاين + مزامنة ====================
 (function () {
   'use strict';
-  const REQUIRE_LOGIN = false;           // دخول مباشر للوحة التحكم مؤقتاً
+  const REQUIRE_LOGIN = true;            // false = بدون شاشة دخول (غير آمن بعد النشر)
   const STORE_ID = 'store1';
   const firebaseConfig = {
     apiKey: "AIzaSyBrT9PYM89d1UaBIRG8tf1g-q1wAqtDn2w",
